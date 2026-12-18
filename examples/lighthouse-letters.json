@@ -1,0 +1,57 @@
+{
+  "title": "The Lighthouse Letters (fictional example)",
+  "story": {
+    "murderer_name": "Ines Varga",
+    "murder_motive": "Ines learned the keeper was about to publish letters proving her family's salvage fortune came from wrecks that were lured onto the rocks, and she needed the harbour inquiry to blame the storm.",
+    "crime_description": "The keeper was found at the foot of the lamp stairs during the night of the regatta storm, with the logbook page for the previous winter torn out.",
+    "timeline": [
+      {"act": "ACT_1", "time": "18:00", "event": "Guests arrive by boat", "participants": ["Ines Varga", "Tomas Reid"]},
+      {"act": "ACT_1", "time": "19:00", "event": "Toast in the gallery", "participants": ["Ines Varga", "Noor Hale"]},
+      {"act": "ACT_2", "time": "20:30", "event": "The keeper argues with two guests", "participants": ["Tomas Reid", "Noor Hale", "Ines Varga", "Leo Marsh"]},
+      {"act": "ACT_2", "time": "21:15", "event": "The lamp fails for four minutes", "participants": ["Tomas Reid", "Noor Hale", "Ines Varga", "Leo Marsh", "Pia Osei"]},
+      {"act": "ACT_3", "time": "22:00", "event": "The body is found", "participants": ["Tomas Reid", "Noor Hale", "Ines Varga", "Leo Marsh", "Pia Osei", "Dara Quinn"]},
+      {"act": "ACT_3", "time": "22:30", "event": "The torn logbook page is found in the stove", "participants": ["Tomas Reid", "Noor Hale", "Ines Varga", "Leo Marsh", "Pia Osei", "Dara Quinn"]}
+    ]
+  },
+  "characters": [
+    {"character_name": "Ines Varga", "actionable_objectives": ["Keep the inquiry on the storm", "Retrieve the letters", "Cast doubt on Tomas"]},
+    {"character_name": "Tomas Reid", "actionable_objectives": ["Hide the debt", "Find out what the keeper knew"]},
+    {"character_name": "Noor Hale", "actionable_objectives": ["Protect a source", "Get the keeper to talk", "Avoid Leo"]},
+    {"character_name": "Leo Marsh", "actionable_objectives": ["Recover a borrowed ring", "Watch Pia"]},
+    {"character_name": "Pia Osei", "actionable_objectives": ["Prove her uncle was innocent", "Find the missing logbook"]},
+    {"character_name": "Dara Quinn", "actionable_objectives": ["Keep the regatta running", "Calm the guests"]}
+  ],
+  "relationships": {
+    "Ines Varga": [
+      {"character_name": "Tomas Reid", "relationship_type": "ALLY"},
+      {"character_name": "Noor Hale", "relationship_type": "RIVAL"},
+      {"character_name": "Pia Osei", "relationship_type": "ENEMY"}
+    ],
+    "Tomas Reid": [
+      {"character_name": "Noor Hale", "relationship_type": "SUSPICIOUS"},
+      {"character_name": "Leo Marsh", "relationship_type": "FRIEND"}
+    ],
+    "Noor Hale": [
+      {"character_name": "Leo Marsh", "relationship_type": "LOVER"},
+      {"character_name": "Dara Quinn", "relationship_type": "COLLEAGUE"}
+    ],
+    "Leo Marsh": [
+      {"character_name": "Pia Osei", "relationship_type": "ADVERSARY"}
+    ],
+    "Pia Osei": [
+      {"character_name": "Dara Quinn", "relationship_type": "FAMILY"}
+    ],
+    "Dara Quinn": [
+      {"character_name": "Tomas Reid", "relationship_type": "MENTOR"}
+    ]
+  },
+  "clues": [
+    {"id": "C1", "tier": 1, "known_by": "Pia Osei", "description": "A salt-stained ledger page with the wreck dates"},
+    {"id": "C2", "tier": 1, "known_by": "Pia Osei", "description": "A wet footprint on the lamp stairs"},
+    {"id": "C3", "tier": 2, "known_by": "Pia Osei", "description": "The keeper's second key is missing"},
+    {"id": "C4", "tier": 2, "known_by": "Noor Hale", "description": "Charred paper in the stove"},
+    {"id": "C5", "tier": 2, "known_by": "Noor Hale", "description": "A telegram from the harbour office"},
+    {"id": "C6", "tier": 3, "known_by": "Dara Quinn", "description": "The regatta schedule shows who left the gallery"},
+    {"id": "C7", "tier": 3, "known_by": "Tomas Reid", "description": "A receipt for lamp oil bought the day before"}
+  ]
+}

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "artefactum"
+version = "0.2.0"
+description = "A method and toolkit for designing murder-mystery games with an LLM: stage gates, a drama score, and ordered human approval."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Maria Luís Martins" }]
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.0", "networkx>=3.0", "scipy>=1.10", "groq>=0.4", "dspy-ai>=2.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/artefactum"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
