@@ -1,6 +1,8 @@
-# Artefactum
+# Bringing Drama
 
 A method and a toolkit for designing murder-mystery games with an LLM, without letting the model decide everything.
+
+*The Python package keeps its first name, `artefactum`.*
 
 **Stack:** Python, Pydantic, NetworkX, SciPy, Groq and DSPy, pytest.
 
